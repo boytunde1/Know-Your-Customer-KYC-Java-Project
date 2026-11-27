@@ -1,4 +1,4 @@
-# Digital KYC Processing System - LinkedList Version
+# Digital KYC Processing System - LinkedList
 
 **Important:** nothing is saved, so all customers are lost when the program closes.
 Only the default admin is recreated each run.
